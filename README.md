@@ -2,6 +2,8 @@
 
 Bilingual (Bahasa Indonesia / English) company-profile website for the fictional B2B strategy and operations consultancy **NusaVektor (PT NusaVektor Konsultama)**. Built with the Next.js App Router, TypeScript, Tailwind CSS v4, Motion, GSAP + ScrollTrigger and Lenis.
 
+**Live deployment:** <https://nusavektor-webprofile.vercel.app> · **Repository:** <https://github.com/Kawankita/nusavektor-webprofile>
+
 ## Stack
 
 | Layer | Choice |
