@@ -1,0 +1,730 @@
+{
+  "meta": {
+    "siteName": "NusaVektor",
+    "legalName": "PT NusaVektor Konsultama",
+    "tagline": "Strategi & operasional B2B",
+    "defaultTitle": "Strategi & Operasional B2B Tanpa Hambatan",
+    "defaultDescription": "Konsultan strategi dan operasional B2B di Jakarta. Audit proses, transformasi digital, analitik direksi, dan tata kelola SLA dengan standar ISO 9001 dan SOC 2.",
+    "keywords": [
+      "konsultan B2B",
+      "audit operasional",
+      "transformasi digital",
+      "tata kelola SLA",
+      "konsultan Jakarta"
+    ]
+  },
+  "common": {
+    "requestQuote": "Minta penawaran",
+    "consultation": "Konsultasi",
+    "viewServices": "Lihat layanan",
+    "contactUs": "Hubungi kami",
+    "learnMore": "Selengkapnya",
+    "allServices": "Semua layanan",
+    "backHome": "Kembali ke beranda",
+    "close": "Tutup",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "language": "Bahasa",
+    "theme": "Tema",
+    "switchLanguage": "Ganti bahasa",
+    "switchTheme": "Ganti tema terang atau gelap",
+    "skipToContent": "Lompat ke konten utama",
+    "openInMaps": "Buka di Google Maps",
+    "responseTime": "Respon ≤ 1×24 jam kerja",
+    "established": "Sejak 2006",
+    "location": "Jakarta, Indonesia",
+    "loading": "Memuat",
+    "sending": "Mengirim",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "call": "Telepon",
+    "next": "Berikutnya",
+    "previous": "Sebelumnya",
+    "page": "Halaman",
+    "menu": "Menu",
+    "newTab": "buka di tab baru"
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang Kami",
+    "services": "Layanan",
+    "process": "Proses",
+    "partners": "Mitra",
+    "contact": "Kontak",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat & Ketentuan"
+  },
+  "header": {
+    "cta": "Minta penawaran",
+    "drawerTitle": "Menu navigasi",
+    "drawerSubtitle": "Jakarta · Surabaya · Medan",
+    "quickContact": "Kontak cepat",
+    "hoursLabel": "Senin–Jumat",
+    "hoursValue": "08.00–18.00 WIB",
+    "menuNote": "Konsultasi awal 30 menit, tanpa biaya."
+  },
+  "hero": {
+    "eyebrow": "Konsultan operasional B2B",
+    "locationTag": "Jakarta · Indonesia",
+    "title": [
+      { "text": "Solusi strategi dan operasional B2B " },
+      { "text": "tanpa hambatan", "accent": true },
+      { "text": " atau " },
+      { "text": "biaya ekstra", "accent": true },
+      { "text": "." }
+    ],
+    "description": "Kontrol penuh di setiap tahap. Kami memetakan proses, mengeksekusi sesuai standar mutu internasional, dan menyerahkan hasil tepat waktu — tanpa biaya tersembunyi.",
+    "note": "Respon maksimal 1×24 jam kerja.",
+    "primaryCta": "Minta penawaran",
+    "secondaryCta": "Lihat layanan",
+    "badgeTitle": "3 kantor operasional",
+    "badgeSub": "Jakarta · Surabaya · Medan",
+    "imageAlt": "Lorong gudang distribusi dengan rak tinggi dan pencahayaan industri",
+    "imageCaption": "Lini distribusi mitra — Jakarta",
+    "contactFab": "Hubungi kami",
+    "contactMenuTitle": "Pilih kanal kontak",
+    "contactMenuDesc": "Tim B2B kami aktif pada jam kerja Jakarta.",
+    "contactOptions": [
+      {
+        "key": "whatsapp",
+        "label": "Chat WhatsApp",
+        "desc": "Respon tercepat, 08.00–18.00 WIB"
+      },
+      {
+        "key": "email",
+        "label": "Email tim B2B",
+        "desc": "Untuk RFP, dokumen, dan lampiran"
+      },
+      {
+        "key": "call",
+        "label": "Telepon kantor",
+        "desc": "Senin–Jumat, 08.00–18.00 WIB"
+      }
+    ],
+    "scrollHint": "Gulir untuk kapabilitas"
+  },
+  "trust": {
+    "yearsValue": 20,
+    "yearsSuffix": "+",
+    "yearsLabel": "Tahun di industri B2B",
+    "yearsSub": "Mitra tepercaya untuk pertumbuhan bisnis Anda",
+    "standardsTitle": "Kami bekerja sesuai standar",
+    "standards": ["ISO 9001", "SOC 2", "Lean Six Sigma", "ITIL"],
+    "standardsLink": "Lihat sertifikasi",
+    "miniLabel": "Alur kerja",
+    "miniImageAlt": "Rak aluminium dengan kardus tertata di studio",
+    "miniSteps": [
+      {
+        "title": "Konsultasi",
+        "desc": "Pemetaan kebutuhan, audit awal, dan target yang terukur."
+      },
+      {
+        "title": "Eksekusi",
+        "desc": "Implementasi bertahap dengan laporan mingguan."
+      },
+      {
+        "title": "Delivery",
+        "desc": "Serah terima terdokumentasi dan pendampingan tim."
+      }
+    ]
+  },
+  "partners": {
+    "title": "Mitra kami",
+    "description": "Dipercaya tim operasional, keuangan, dan teknologi di tujuh industri.",
+    "prev": "Logo mitra sebelumnya",
+    "next": "Logo mitra berikutnya",
+    "logos": [
+      "ASTRA DIGITAL",
+      "KARYA MANDIRI",
+      "SINAR LOGISTIK",
+      "BINTANG ENERGI",
+      "GRAHA TEKNIKA",
+      "NUSANTARA MEDIKA",
+      "PRIMA FINANSIAL"
+    ]
+  },
+  "services": {
+    "eyebrow": "Kapabilitas",
+    "heading": "Layanan cerdas untuk bisnis Anda",
+    "description": "Empat disiplin yang bisa berdiri sendiri atau digabung menjadi program 90 hari.",
+    "cta": "Minta penawaran",
+    "detailBadge": "Detail tugas B2B",
+    "detailCta": "Ajukan cakupan tugas",
+    "viewCta": "Lihat cakupan",
+    "slaLabel": "SLA",
+    "deliverableLabel": "Yang Anda terima",
+    "selectedLabel": "Sedang dilihat",
+    "items": [
+      {
+        "slug": "strategi-audit-bisnis",
+        "title": "Strategi & audit bisnis",
+        "shortDesc": "Pemetaan proses dan efisiensi biaya menyeluruh.",
+        "fullDesc": "Kami membedah alur kerja lintas divisi, menemukan titik bocor biaya, lalu menyusun roadmap yang bisa dieksekusi tanpa menghentikan operasi.",
+        "sla": "14 hari kerja",
+        "deliverables": [
+          "Audit alur kerja lintas divisi & identifikasi bottleneck",
+          "Analisis struktur biaya operasional & proyeksi ROI",
+          "Dokumen SOP & roadmap implementasi 90 hari"
+        ]
+      },
+      {
+        "slug": "transformasi-digital",
+        "title": "Transformasi digital",
+        "shortDesc": "Integrasi ERP, otomasi alur kerja, dan kontrol stok.",
+        "fullDesc": "Dari pemilihan sistem sampai migrasi data, kami menghubungkan ERP, CRM, dan inventaris menjadi satu alur kerja yang bisa diaudit.",
+        "sla": "30 hari kerja",
+        "deliverables": [
+          "Integrasi ERP, CRM & sinkronisasi data inventaris",
+          "Otomasi persetujuan pengadaan & alur dokumen B2B",
+          "Migrasi infrastruktur cloud tanpa downtime"
+        ]
+      },
+      {
+        "slug": "analitik-pelaporan",
+        "title": "Analitik & pelaporan",
+        "shortDesc": "Pelaporan kinerja terukur untuk kebutuhan direksi.",
+        "fullDesc": "Satu dasbor untuk pertanyaan yang paling sering ditanyakan direksi: margin per lini, kepatuhan SLA, dan proyeksi permintaan kuartal berikutnya.",
+        "sla": "10 hari kerja",
+        "deliverables": [
+          "Dasbor KPI eksekutif real-time untuk direksi",
+          "Otomasi laporan keuangan & metrik SLA mingguan",
+          "Pemodelan proyeksi permintaan & efisiensi rantai pasok"
+        ]
+      },
+      {
+        "slug": "tata-kelola-sla",
+        "title": "Tata kelola & SLA",
+        "shortDesc": "Skema SLA khusus, pendampingan SOP, dan tata kelola tim.",
+        "fullDesc": "Untuk tim yang tumbuh cepat: kami merapikan hak akses, kontrak, dan ritme operasional agar keputusan tetap cepat saat volume naik.",
+        "sla": "7 hari kerja",
+        "deliverables": [
+          "Penyesuaian skema kontrak, FIFO/LIFO & multi-entitas",
+          "Pendampingan onboarding tim & tata kelola hak akses",
+          "Dedicated account manager dengan dukungan prioritas"
+        ]
+      }
+    ],
+    "additionalLabel": "Layanan tambahan",
+    "additionalTitle": "Perlu cakupan yang lebih spesifik?",
+    "additionalDesc": "Tiga layanan pendek yang bisa dimulai tanpa kontrak tahunan.",
+    "additionalCta": "Ajukan layanan ini",
+    "additional": [
+      {
+        "title": "Audit sistem",
+        "meta": "14 hari kerja",
+        "desc": "Evaluasi infrastruktur TI, keamanan data, dan kepatuhan ISO/SOC 2 dalam satu laporan eksekutif."
+      },
+      {
+        "title": "Pelatihan tim",
+        "meta": "2–3 hari",
+        "desc": "Lokakarya intensif SOP operasional dan adopsi perangkat lunak untuk tim internal Anda."
+      },
+      {
+        "title": "Maintenance & SLA",
+        "meta": "Bulanan",
+        "desc": "Pemeliharaan sistem berkala, pemantauan 24/7, dan dukungan teknis prioritas."
+      }
+    ],
+    "hours": {
+      "title": "Jam operasional",
+      "live": "Waktu Jakarta",
+      "openNow": "Buka sekarang",
+      "closedNow": "Tutup",
+      "byAppointment": "Dengan perjanjian",
+      "note": "Konsultasi & audit berdasarkan perjanjian.",
+      "timezone": "WIB · Asia/Jakarta",
+      "today": "Hari ini",
+      "days": [
+        { "label": "Senin", "short": "Sen", "hours": "08.00 — 18.00" },
+        { "label": "Selasa", "short": "Sel", "hours": "08.00 — 18.00" },
+        { "label": "Rabu", "short": "Rab", "hours": "08.00 — 18.00" },
+        { "label": "Kamis", "short": "Kam", "hours": "08.00 — 18.00" },
+        { "label": "Jumat", "short": "Jum", "hours": "08.00 — 18.00" },
+        { "label": "Sabtu", "short": "Sab", "hours": "Dengan perjanjian" },
+        { "label": "Minggu", "short": "Min", "hours": "Tutup" }
+      ]
+    }
+  },
+  "process": {
+    "eyebrow": "Alur kerja",
+    "heading": "Proses kerja komprehensif",
+    "description": "Satu tim, satu garis waktu, satu titik akuntabilitas.",
+    "cardTitle": "Proses end-to-end",
+    "counterPrefix": "Tahap",
+    "nextLabel": "Tahap berikutnya",
+    "imageAlt": "Engineer meninjau sistem otomasi di lantai produksi",
+    "imageCaption": "Implementasi lini otomasi mitra — Q3 2025",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Discovery & audit kebutuhan",
+        "meta": "Minggu 1–2",
+        "description": "Pemetaan tantangan bisnis, audit proses berjalan, dan penetapan target KPI yang disepakati bersama."
+      },
+      {
+        "number": "02",
+        "title": "Perancangan strategi & arsitektur",
+        "meta": "Minggu 3–4",
+        "description": "Penyusunan cetak biru operasional, jadwal eksekusi, pembagian peran, dan alokasi sumber daya."
+      },
+      {
+        "number": "03",
+        "title": "Implementasi & integrasi terukur",
+        "meta": "Minggu 5–10",
+        "description": "Eksekusi bertahap dengan pelaporan mingguan, kontrol mutu, dan ruang koreksi sebelum go-live."
+      },
+      {
+        "number": "04",
+        "title": "Optimasi & dukungan berkelanjutan",
+        "meta": "Minggu 11–12",
+        "description": "Evaluasi performa pasca-peluncuran, pelatihan tim, serta penyesuaian saat skala bisnis bertambah."
+      }
+    ]
+  },
+  "kpi": {
+    "eyebrow": "Dampak terukur",
+    "caption": "Diverifikasi dari 150+ proyek sejak 2006.",
+    "items": [
+      { "value": 99.8, "decimals": 1, "suffix": "%", "label": "Akurasi eksekusi" },
+      { "value": 24, "decimals": 0, "suffix": "/7", "label": "Dukungan & kontrol" },
+      { "value": 150, "decimals": 0, "suffix": "+", "label": "Proyek terselesaikan" },
+      { "value": 100, "decimals": 0, "suffix": "+", "label": "Klien B2B puas" }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Langkah berikutnya",
+    "title": "Siap memetakan 90 hari pertama?",
+    "description": "Kirim ringkasan operasi Anda. Kami balas dengan hipotesis, ruang lingkup, dan estimasi waktu — bukan presentasi penjualan.",
+    "primary": "Jadwalkan konsultasi",
+    "secondary": "Chat WhatsApp",
+    "note": "Gratis · 30 menit · tanpa komitmen"
+  },
+  "footer": {
+    "blurb": "Kantor konsultansi strategi dan operasional B2B. Tiga hub operasional, satu standar eksekusi.",
+    "columns": {
+      "company": "Perusahaan",
+      "services": "Layanan",
+      "contact": "Kantor pusat"
+    },
+    "addressLabel": "Alamat",
+    "address": ["Menara Sentraya, Lt. 18", "Jl. Jend. Sudirman Kav. 52–53", "Jakarta Selatan 12190"],
+    "phoneLabel": "Telepon",
+    "emailLabel": "Email",
+    "hoursLabel": "Jam kerja",
+    "hours": "Senin–Jumat · 08.00–18.00 WIB",
+    "legal": {
+      "privacy": "Kebijakan Privasi",
+      "terms": "Syarat & Ketentuan"
+    },
+    "social": {
+      "linkedin": "LinkedIn NusaVektor",
+      "instagram": "Instagram NusaVektor"
+    },
+    "copyright": "© 2026 PT NusaVektor Konsultama. Seluruh hak cipta dilindungi.",
+    "coordinate": "6.2249° S · 106.8090° E",
+    "backTop": "Kembali ke atas"
+  },
+  "about": {
+    "meta": {
+      "title": "Tentang Kami",
+      "description": "Sejak 2006, NusaVektor membantu tim B2B merapikan operasi, mengukur kinerja, dan menyerahkan hasil tepat waktu. Kenali tim, nilai, dan sertifikasi kami."
+    },
+    "hero": {
+      "eyebrow": "Tentang NusaVektor",
+      "title": [
+        { "text": "Kami membangun operasi yang bisa " },
+        { "text": "dipertanggungjawabkan", "accent": true },
+        { "text": "." }
+      ],
+      "description": "NusaVektor adalah kantor konsultansi strategi dan operasional B2B. Kami bekerja di sisi eksekusi: merapikan proses, memasang sistem, dan memastikan angkanya bisa dipertanggungjawabkan.",
+      "imageAlt": "Gudang dengan rak tinggi dan kardus tertata",
+      "badgeTitle": "Kantor pusat",
+      "badgeSub": "Jakarta Selatan",
+      "facts": [
+        { "value": "2006", "label": "Tahun berdiri" },
+        { "value": "42", "label": "Konsultan & staf" },
+        { "value": "3", "label": "Hub operasional" }
+      ]
+    },
+    "story": {
+      "eyebrow": "Profil",
+      "heading": "Dibangun dari lantai operasi, bukan dari ruang presentasi.",
+      "paragraphs": [
+        "Kami memulai sebagai tim audit proses untuk distributor dan manufaktur di Jawa. Pekerjaannya sederhana: datang ke lantai produksi, hitung alurnya, dan temukan di mana waktu serta biaya terbuang.",
+        "Dua puluh tahun kemudian, disiplin itu tidak berubah. Setiap engagement masih dimulai dari observasi lapangan, diukur dengan data, dan diakhiri dengan dokumen yang bisa dijalankan tim Anda sendiri."
+      ],
+      "quote": "Kalau sebuah rekomendasi tidak bisa dijalankan oleh tim klien tanpa kami, rekomendasi itu belum selesai.",
+      "quoteBy": "Arga Prawira — Managing Partner"
+    },
+    "values": {
+      "eyebrow": "Nilai inti",
+      "heading": "Tiga hal yang tidak kami negosiasikan.",
+      "items": [
+        {
+          "title": "Terukur",
+          "desc": "Setiap rekomendasi punya baseline, target, dan cara verifikasi. Tanpa itu, kami tidak memulai."
+        },
+        {
+          "title": "Transparan",
+          "desc": "Ruang lingkup, biaya, dan risiko ditulis di awal. Tidak ada biaya kejutan di tengah proyek."
+        },
+        {
+          "title": "Bertanggung jawab",
+          "desc": "Satu partner memimpin setiap engagement dari discovery sampai serah terima."
+        }
+      ]
+    },
+    "visionMission": {
+      "visionLabel": "Visi",
+      "vision": "Menjadi mitra operasional paling dapat diandalkan bagi bisnis B2B Indonesia di pasar regional.",
+      "missionLabel": "Misi",
+      "mission": [
+        "Menghadirkan standar eksekusi internasional yang bisa diakses perusahaan menengah.",
+        "Membangun kapabilitas internal klien, bukan ketergantungan pada konsultan.",
+        "Menjaga transparansi biaya, jadwal, dan hasil di setiap tahap kerja."
+      ]
+    },
+    "certifications": {
+      "eyebrow": "Standar & sertifikasi",
+      "heading": "Audit kami mengikuti kerangka yang diakui.",
+      "description": "Sertifikasi berlaku untuk proses internal dan metodologi audit yang kami gunakan pada klien.",
+      "items": [
+        {
+          "name": "ISO 9001:2015",
+          "issuer": "Sistem manajemen mutu",
+          "year": "Sejak 2014",
+          "desc": "Kontrol mutu untuk seluruh siklus engagement, dari proposal sampai serah terima."
+        },
+        {
+          "name": "SOC 2 Type II",
+          "issuer": "Keamanan informasi",
+          "year": "Sejak 2021",
+          "desc": "Kontrol keamanan, ketersediaan, dan kerahasiaan data klien yang diaudit tahunan."
+        },
+        {
+          "name": "Lean Six Sigma",
+          "issuer": "Black Belt in-house",
+          "year": "Sejak 2009",
+          "desc": "Metodologi eliminasi pemborosan yang dipakai pada audit proses dan biaya."
+        },
+        {
+          "name": "ITIL 4",
+          "issuer": "Manajemen layanan TI",
+          "year": "Sejak 2018",
+          "desc": "Kerangka tata kelola layanan untuk desain SLA dan operasi dukungan."
+        }
+      ]
+    },
+    "timeline": {
+      "eyebrow": "Perjalanan",
+      "heading": "Dua puluh tahun, tiga hub.",
+      "items": [
+        {
+          "year": "2006",
+          "title": "Didirikan di Jakarta",
+          "desc": "Berawal dari tim audit proses untuk distributor bahan bangunan."
+        },
+        {
+          "year": "2012",
+          "title": "Ekspansi Surabaya",
+          "desc": "Hub operasional kedua untuk klien manufaktur di Jawa Timur."
+        },
+        {
+          "year": "2018",
+          "title": "Praktik transformasi digital",
+          "desc": "Tim ERP, integrasi, dan otomasi alur kerja dibentuk."
+        },
+        {
+          "year": "2022",
+          "title": "Klien B2B ke-100",
+          "desc": "Layanan analitik direksi dan tata kelola SLA diluncurkan."
+        },
+        {
+          "year": "2026",
+          "title": "Hub Medan & praktik 90 hari",
+          "desc": "Program implementasi 90 hari menjadi standar engagements."
+        }
+      ]
+    },
+    "team": {
+      "eyebrow": "Tim inti",
+      "heading": "Partner yang memimpin langsung.",
+      "description": "Tidak ada handover ke tim junior. Partner yang Anda temui di discovery adalah partner yang menandatangani serah terima.",
+      "linkedinLabel": "Profil LinkedIn",
+      "members": [
+        {
+          "name": "Arga Prawira",
+          "role": "Managing Partner",
+          "bio": "20 tahun audit operasional untuk distributor dan manufaktur."
+        },
+        {
+          "name": "Nadia Kusuma",
+          "role": "Head of Operations",
+          "bio": "Memimpin program implementasi dan kontrol mutu lintas hub."
+        },
+        {
+          "name": "Raka Mahendra",
+          "role": "Director, Digital Transformation",
+          "bio": "Arsitek integrasi ERP dan otomasi alur kerja B2B."
+        },
+        {
+          "name": "Sinta Hardjono",
+          "role": "Head of Client Success",
+          "bio": "Menjaga ritme pelaporan, SLA, dan kepuasan klien jangka panjang."
+        }
+      ]
+    }
+  },
+  "servicesPage": {
+    "meta": {
+      "title": "Layanan",
+      "description": "Audit bisnis, transformasi digital, analitik direksi, dan tata kelola SLA. Empat disiplin NusaVektor dengan SLA dan deliverable yang jelas."
+    },
+    "hero": {
+      "eyebrow": "Layanan",
+      "title": [
+        { "text": "Empat disiplin, satu " },
+        { "text": "standar eksekusi", "accent": true },
+        { "text": "." }
+      ],
+      "description": "Mulai dari satu masalah yang paling mahal, atau gabungkan semuanya menjadi program 90 hari dengan satu garis waktu.",
+      "note": "Semua engagement dimulai dengan discovery 30 menit tanpa biaya."
+    },
+    "scope": {
+      "eyebrow": "Lingkup kerja",
+      "heading": "Detail, SLA, dan hasil yang bisa diverifikasi.",
+      "description": "Setiap layanan punya deliverable tertulis. Tidak ada ruang lingkup abu-abu.",
+      "deliverablesLabel": "Yang Anda terima",
+      "slaLabel": "Estimasi SLA",
+      "cta": "Ajukan cakupan tugas"
+    },
+    "addons": {
+      "eyebrow": "Layanan tambahan",
+      "heading": "Tiga cara cepat untuk mulai.",
+      "description": "Cakupan pendek, hasil spesifik, tanpa kontrak tahunan."
+    },
+    "faq": {
+      "eyebrow": "Pertanyaan umum",
+      "heading": "Hal yang biasanya ditanyakan tim procurement.",
+      "items": [
+        {
+          "q": "Bagaimana skema biaya proyek?",
+          "a": "Kami menggunakan fixed-fee per fase dengan ruang lingkup tertulis. Untuk program 90 hari, biaya dibagi menjadi tiga termin yang mengikuti milestone, bukan tanggal."
+        },
+        {
+          "q": "Apakah tim kami perlu menyediakan orang khusus?",
+          "a": "Ya, minimal satu process owner dari tim Anda per workstream. Kami bekerja bersama tim internal, bukan menggantikannya, agar kapabilitas tetap tinggal setelah proyek selesai."
+        },
+        {
+          "q": "Apakah bisa mulai tanpa audit penuh?",
+          "a": "Bisa. Layanan tambahan seperti audit sistem atau pelatihan tim dirancang sebagai engagement pendek 2–14 hari kerja."
+        },
+        {
+          "q": "Bagaimana kerahasiaan data dijamin?",
+          "a": "Kami menandatangani NDA sebelum discovery, membatasi akses data per workstream, dan menjalankan kontrol sesuai SOC 2 Type II. Seluruh dokumen dikembalikan atau dihapus saat serah terima."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Kontak",
+      "description": "Jadwalkan konsultasi B2B dengan NusaVektor. Kirim ringkasan kebutuhan, telepon kantor Jakarta, atau chat WhatsApp tim kami."
+    },
+    "hero": {
+      "eyebrow": "Kontak",
+      "title": [
+        { "text": "Mari bicara tentang " },
+        { "text": "operasi Anda", "accent": true },
+        { "text": "." }
+      ],
+      "description": "Ceritakan target atau hambatan yang sedang Anda hadapi. Kami akan merespons dengan pertanyaan yang tepat, bukan brosur.",
+      "note": "Untuk RFP dan dokumen pengadaan, kirim ke procurement@nusavektor.co.id."
+    },
+    "form": {
+      "title": "Formulir konsultasi B2B",
+      "desc": "Kolom bertanda * wajib diisi. Data hanya digunakan untuk menindaklanjuti permintaan ini.",
+      "name": "Nama lengkap",
+      "company": "Nama perusahaan",
+      "email": "Email bisnis",
+      "phone": "Nomor WhatsApp",
+      "service": "Layanan yang diminati",
+      "message": "Ringkasan kebutuhan",
+      "consent": "Saya setuju data ini diproses sesuai",
+      "consentLink": "Kebijakan Privasi",
+      "submit": "Kirim permintaan",
+      "submitting": "Mengirim permintaan",
+      "successTitle": "Permintaan Anda sudah tercatat.",
+      "successDesc": "Tim B2B akan menghubungi Anda dalam 1×24 jam kerja. Jika mendesak, gunakan WhatsApp di samping.",
+      "reset": "Kirim permintaan lain",
+      "responseNote": "Respon ≤ 1×24 jam kerja",
+      "privacyNote": "Kami tidak membagikan data Anda ke pihak ketiga.",
+      "optional": "opsional",
+      "servicePlaceholder": "Pilih layanan",
+      "other": "Lainnya / belum yakin",
+      "placeholders": {
+        "name": "Nama dan jabatan",
+        "company": "PT / CV / nama usaha",
+        "email": "nama@perusahaan.co.id",
+        "phone": "+62 812 3456 7890",
+        "message": "Target proyek, hambatan operasional, atau tenggat yang sedang dihadapi…"
+      },
+      "errors": {
+        "name": "Nama minimal 2 karakter.",
+        "company": "Nama perusahaan minimal 2 karakter.",
+        "email": "Masukkan email bisnis yang valid.",
+        "phone": "Gunakan nomor Indonesia, mis. 0812 3456 7890.",
+        "service": "Pilih salah satu layanan.",
+        "message": "Ceritakan kebutuhan Anda minimal 20 karakter.",
+        "consent": "Persetujuan privasi diperlukan.",
+        "generic": "Permintaan gagal dikirim. Coba lagi atau hubungi WhatsApp kami.",
+        "captcha": "Verifikasi keamanan gagal. Muat ulang halaman dan coba lagi."
+      }
+    },
+    "sidebar": {
+      "eyebrow": "Kontak langsung",
+      "title": "Lebih suka kanal lain?",
+      "desc": "Tim B2B kami aktif pada jam kerja Jakarta.",
+      "whatsapp": "WhatsApp Business",
+      "whatsappDesc": "Respon tercepat untuk pertanyaan singkat.",
+      "email": "Email",
+      "emailDesc": "Untuk RFP, NDA, dan lampiran dokumen.",
+      "phone": "Telepon kantor",
+      "phoneDesc": "Senin–Jumat, 08.00–18.00 WIB.",
+      "responseTitle": "Apa yang terjadi setelah Anda mengirim?",
+      "responseDesc": "Kami membaca ringkasan, menyiapkan 3–5 pertanyaan klarifikasi, lalu menawarkan slot discovery 30 menit.",
+      "hoursTitle": "Jam operasional"
+    },
+    "offices": {
+      "title": "Tiga hub operasional",
+      "desc": "Kantor pusat di Jakarta, dengan tim lapangan di Surabaya dan Medan.",
+      "items": [
+        {
+          "city": "Jakarta",
+          "label": "Kantor pusat",
+          "address": "Menara Sentraya, Lt. 18, Jl. Jend. Sudirman Kav. 52–53, Jakarta Selatan 12190",
+          "phone": "+62 21 5060 2006"
+        },
+        {
+          "city": "Surabaya",
+          "label": "Hub operasional",
+          "address": "Pakuwon Center, Lt. 12, Jl. Embong Malang 1–5, Surabaya 60261",
+          "phone": "+62 31 9920 2012"
+        },
+        {
+          "city": "Medan",
+          "label": "Hub operasional",
+          "address": "Medan Business Center, Lt. 9, Jl. Gatot Subroto 288, Medan 20112",
+          "phone": "+62 61 8050 2018"
+        }
+      ]
+    },
+    "map": {
+      "title": "Kantor pusat Jakarta",
+      "desc": "Menara Sentraya, SCBD — 5 menit dari MRT Istora Mandiri.",
+      "cta": "Buka di Google Maps",
+      "addressLabel": "Alamat"
+    }
+  },
+  "legal": {
+    "updatedLabel": "Terakhir diperbarui",
+    "privacy": {
+      "title": "Kebijakan Privasi",
+      "updated": "1 Januari 2026",
+      "intro": "Kebijakan ini menjelaskan bagaimana PT NusaVektor Konsultama mengumpulkan, menggunakan, dan melindungi data yang Anda kirimkan melalui situs ini.",
+      "sections": [
+        {
+          "heading": "1. Data yang kami kumpulkan",
+          "paragraphs": [
+            "Kami mengumpulkan data yang Anda isi pada formulir kontak: nama, nama perusahaan, email bisnis, nomor WhatsApp, layanan yang diminati, dan ringkasan kebutuhan.",
+            "Kami juga mencatat data teknis agregat seperti halaman yang dikunjungi dan jenis perangkat untuk keperluan analitik."
+          ]
+        },
+        {
+          "heading": "2. Dasar dan tujuan pemrosesan",
+          "paragraphs": [
+            "Data diproses atas dasar kepentingan sah kami untuk menindaklanjuti permintaan konsultasi dan menyiapkan penawaran.",
+            "Kami tidak menggunakan data Anda untuk penjualan ke pihak ketiga atau kampanye yang tidak Anda minta."
+          ]
+        },
+        {
+          "heading": "3. Penyimpanan dan keamanan",
+          "paragraphs": [
+            "Data disimpan pada infrastruktur cloud dengan enkripsi transit dan akses berbasis peran. Akses dibatasi pada tim B2B dan partner yang menangani permintaan Anda.",
+            "Kami menyimpan data prospek maksimal 24 bulan sejak kontak terakhir, kecuali ada hubungan kontraktual yang berlaku."
+          ]
+        },
+        {
+          "heading": "4. Pihak ketiga",
+          "paragraphs": [
+            "Kami menggunakan penyedia email transaksional, layanan analitik, dan perlindungan formulir (Cloudflare Turnstile) yang memproses data sesuai instruksi kami.",
+            "Setiap pemroses data terikat perjanjian kerahasiaan dan kewajiban kepatuhan."
+          ]
+        },
+        {
+          "heading": "5. Hak Anda",
+          "paragraphs": [
+            "Anda dapat meminta akses, koreksi, atau penghapusan data dengan mengirim email ke privacy@nusavektor.co.id. Kami merespons dalam 14 hari kerja.",
+            "Jika Anda berada di yurisdiksi dengan hukum perlindungan data yang berlaku, hak tambahan Anda tetap kami hormati."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Syarat & Ketentuan",
+      "updated": "1 Januari 2026",
+      "intro": "Syarat ini mengatur penggunaan situs NusaVektor dan sifat informasi yang ditampilkan di dalamnya.",
+      "sections": [
+        {
+          "heading": "1. Informasi situs",
+          "paragraphs": [
+            "Seluruh konten disediakan untuk informasi umum. Angka, studi kasus, dan estimasi SLA bersifat indikatif dan tidak menggantikan perjanjian kerja yang ditandatangani.",
+            "Kami berupaya menjaga akurasi, namun tidak menjamin situs bebas dari kesalahan atau selalu tersedia tanpa gangguan."
+          ]
+        },
+        {
+          "heading": "2. Kekayaan intelektual",
+          "paragraphs": [
+            "Nama, logo, desain, dan materi di situs ini dimiliki PT NusaVektor Konsultama atau pemberi lisensinya.",
+            "Anda tidak boleh menyalin atau menggunakan materi untuk tujuan komersial tanpa izin tertulis."
+          ]
+        },
+        {
+          "heading": "3. Penggunaan yang diizinkan",
+          "paragraphs": [
+            "Anda setuju menggunakan situs ini secara wajar, tidak mengganggu keamanan atau kinerjanya, dan tidak mengirimkan konten yang melanggar hukum.",
+            "Formulir kontak tidak boleh digunakan untuk spam, penipuan, atau pengiriman malware."
+          ]
+        },
+        {
+          "heading": "4. Batasan tanggung jawab",
+          "paragraphs": [
+            "Keputusan bisnis yang Anda ambil berdasarkan informasi di situs ini sepenuhnya menjadi tanggung jawab Anda.",
+            "Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kerugian tidak langsung yang timbul dari penggunaan situs."
+          ]
+        },
+        {
+          "heading": "5. Hukum yang berlaku",
+          "paragraphs": [
+            "Syarat ini tunduk pada hukum Republik Indonesia. Sengketa diselesaikan melalui musyawarah, dan jika diperlukan, pada pengadilan yang berwenang di Jakarta Selatan.",
+            "Pertanyaan mengenai syarat ini dapat dikirim ke legal@nusavektor.co.id."
+          ]
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Halaman ini tidak ada di peta kami.",
+    "description": "Tautannya mungkin sudah berubah. Mulai lagi dari beranda, atau langsung berbicara dengan tim B2B.",
+    "cta": "Kembali ke beranda",
+    "secondary": "Hubungi tim"
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "tooltip": "Chat tim B2B",
+    "message": "Halo NusaVektor, saya ingin berkonsultasi mengenai kebutuhan operasional B2B kami.",
+    "servicePrefix": "Halo NusaVektor, saya ingin berkonsultasi tentang layanan",
+    "closing": "Terima kasih."
+  }
+}

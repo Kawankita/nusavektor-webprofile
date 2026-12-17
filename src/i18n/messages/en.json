@@ -1,0 +1,730 @@
+{
+  "meta": {
+    "siteName": "NusaVektor",
+    "legalName": "PT NusaVektor Konsultama",
+    "tagline": "B2B strategy & operations",
+    "defaultTitle": "B2B Strategy & Operations Without Friction",
+    "defaultDescription": "A B2B strategy and operations consultancy in Jakarta. Process audits, digital transformation, executive analytics, and SLA governance under ISO 9001 and SOC 2 standards.",
+    "keywords": [
+      "B2B consultancy",
+      "operations audit",
+      "digital transformation",
+      "SLA governance",
+      "Jakarta consultant"
+    ]
+  },
+  "common": {
+    "requestQuote": "Request a quote",
+    "consultation": "Consultation",
+    "viewServices": "View services",
+    "contactUs": "Contact us",
+    "learnMore": "Learn more",
+    "allServices": "All services",
+    "backHome": "Back to home",
+    "close": "Close",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "theme": "Theme",
+    "switchLanguage": "Switch language",
+    "switchTheme": "Toggle light or dark theme",
+    "skipToContent": "Skip to main content",
+    "openInMaps": "Open in Google Maps",
+    "responseTime": "Reply within 1 business day",
+    "established": "Since 2006",
+    "location": "Jakarta, Indonesia",
+    "loading": "Loading",
+    "sending": "Sending",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "call": "Call",
+    "next": "Next",
+    "previous": "Previous",
+    "page": "Page",
+    "menu": "Menu",
+    "newTab": "opens in a new tab"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "process": "Process",
+    "partners": "Partners",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "header": {
+    "cta": "Request a quote",
+    "drawerTitle": "Navigation menu",
+    "drawerSubtitle": "Jakarta · Surabaya · Medan",
+    "quickContact": "Quick contact",
+    "hoursLabel": "Monday–Friday",
+    "hoursValue": "08.00–18.00 WIB",
+    "menuNote": "A 30-minute intro call, at no cost."
+  },
+  "hero": {
+    "eyebrow": "B2B operations consultancy",
+    "locationTag": "Jakarta · Indonesia",
+    "title": [
+      { "text": "Reliable B2B strategy and operations " },
+      { "text": "without delays", "accent": true },
+      { "text": " or " },
+      { "text": "extra costs", "accent": true },
+      { "text": "." }
+    ],
+    "description": "Full control at every stage. We map the process, execute to international quality standards, and hand over on time — with no hidden costs.",
+    "note": "Reply within one business day.",
+    "primaryCta": "Request a quote",
+    "secondaryCta": "View services",
+    "badgeTitle": "3 operational hubs",
+    "badgeSub": "Jakarta · Surabaya · Medan",
+    "imageAlt": "Warehouse aisle with tall pallet racks under industrial lighting",
+    "imageCaption": "Partner distribution line — Jakarta",
+    "contactFab": "Contact us",
+    "contactMenuTitle": "Choose a channel",
+    "contactMenuDesc": "Our B2B team is online during Jakarta business hours.",
+    "contactOptions": [
+      {
+        "key": "whatsapp",
+        "label": "Chat on WhatsApp",
+        "desc": "Fastest reply, 08.00–18.00 WIB"
+      },
+      {
+        "key": "email",
+        "label": "Email the B2B team",
+        "desc": "For RFPs, documents, and attachments"
+      },
+      {
+        "key": "call",
+        "label": "Call the office",
+        "desc": "Monday–Friday, 08.00–18.00 WIB"
+      }
+    ],
+    "scrollHint": "Scroll for capabilities"
+  },
+  "trust": {
+    "yearsValue": 20,
+    "yearsSuffix": "+",
+    "yearsLabel": "Years in the B2B market",
+    "yearsSub": "A trusted partner for your business growth",
+    "standardsTitle": "We work to these standards",
+    "standards": ["ISO 9001", "SOC 2", "Lean Six Sigma", "ITIL"],
+    "standardsLink": "View certifications",
+    "miniLabel": "How we work",
+    "miniImageAlt": "Aluminium rack with neatly stacked boxes in a studio",
+    "miniSteps": [
+      {
+        "title": "Consultation",
+        "desc": "Needs mapping, baseline audit, and measurable targets."
+      },
+      {
+        "title": "Execution",
+        "desc": "Phased delivery with weekly progress reporting."
+      },
+      {
+        "title": "Handover",
+        "desc": "Documented delivery and team enablement."
+      }
+    ]
+  },
+  "partners": {
+    "title": "Our partners",
+    "description": "Trusted by operations, finance, and technology teams across seven industries.",
+    "prev": "Previous partner logo",
+    "next": "Next partner logo",
+    "logos": [
+      "ASTRA DIGITAL",
+      "KARYA MANDIRI",
+      "SINAR LOGISTIK",
+      "BINTANG ENERGI",
+      "GRAHA TEKNIKA",
+      "NUSANTARA MEDIKA",
+      "PRIMA FINANSIAL"
+    ]
+  },
+  "services": {
+    "eyebrow": "Capabilities",
+    "heading": "Smart services for your business",
+    "description": "Four disciplines that stand alone or combine into a 90-day program.",
+    "cta": "Request a quote",
+    "detailBadge": "B2B task detail",
+    "detailCta": "Request this scope",
+    "viewCta": "View scope",
+    "slaLabel": "SLA",
+    "deliverableLabel": "What you receive",
+    "selectedLabel": "Now viewing",
+    "items": [
+      {
+        "slug": "strategi-audit-bisnis",
+        "title": "Business strategy & audit",
+        "shortDesc": "Cross-functional process mapping and cost efficiency.",
+        "fullDesc": "We open up cross-division workflows, find where cost leaks, and build a roadmap your team can execute without stopping operations.",
+        "sla": "14 business days",
+        "deliverables": [
+          "Cross-division workflow audit & bottleneck mapping",
+          "Operational cost structure & ROI projection",
+          "SOP documentation & 90-day implementation roadmap"
+        ]
+      },
+      {
+        "slug": "transformasi-digital",
+        "title": "Digital transformation",
+        "shortDesc": "ERP integration, workflow automation, and stock control.",
+        "fullDesc": "From system selection to data migration, we connect ERP, CRM, and inventory into one auditable workflow.",
+        "sla": "30 business days",
+        "deliverables": [
+          "ERP, CRM & inventory data synchronisation",
+          "Procurement approval & B2B document automation",
+          "Zero-downtime cloud infrastructure migration"
+        ]
+      },
+      {
+        "slug": "analitik-pelaporan",
+        "title": "Analytics & reporting",
+        "shortDesc": "Measurable performance reporting for leadership.",
+        "fullDesc": "One dashboard for the questions your board keeps asking: margin by line, SLA compliance, and next-quarter demand forecasts.",
+        "sla": "10 business days",
+        "deliverables": [
+          "Real-time executive KPI dashboards",
+          "Automated weekly financial & SLA reporting",
+          "Demand forecasting & supply-chain efficiency modelling"
+        ]
+      },
+      {
+        "slug": "tata-kelola-sla",
+        "title": "Governance & SLA",
+        "shortDesc": "Custom SLA tiers, SOP enablement, and team governance.",
+        "fullDesc": "For fast-growing teams: we tidy up access rights, contracts, and operating rhythm so decisions stay fast as volume grows.",
+        "sla": "7 business days",
+        "deliverables": [
+          "Custom contract tiers, FIFO/LIFO & multi-entity setup",
+          "Team onboarding & access governance",
+          "Dedicated account manager with priority support"
+        ]
+      }
+    ],
+    "additionalLabel": "Additional services",
+    "additionalTitle": "Need a narrower scope?",
+    "additionalDesc": "Three short engagements you can start without an annual contract.",
+    "additionalCta": "Request this service",
+    "additional": [
+      {
+        "title": "System audit",
+        "meta": "14 business days",
+        "desc": "IT infrastructure, data security, and ISO/SOC 2 compliance reviewed in one executive report."
+      },
+      {
+        "title": "Team training",
+        "meta": "2–3 days",
+        "desc": "Intensive operational SOP and software adoption workshops for your internal team."
+      },
+      {
+        "title": "Maintenance & SLA",
+        "meta": "Monthly",
+        "desc": "Scheduled system maintenance, 24/7 monitoring, and priority technical support."
+      }
+    ],
+    "hours": {
+      "title": "Operating hours",
+      "live": "Jakarta time",
+      "openNow": "Open now",
+      "closedNow": "Closed",
+      "byAppointment": "By appointment",
+      "note": "Consultations & audits by appointment.",
+      "timezone": "WIB · Asia/Jakarta",
+      "today": "Today",
+      "days": [
+        { "label": "Monday", "short": "Mon", "hours": "08.00 — 18.00" },
+        { "label": "Tuesday", "short": "Tue", "hours": "08.00 — 18.00" },
+        { "label": "Wednesday", "short": "Wed", "hours": "08.00 — 18.00" },
+        { "label": "Thursday", "short": "Thu", "hours": "08.00 — 18.00" },
+        { "label": "Friday", "short": "Fri", "hours": "08.00 — 18.00" },
+        { "label": "Saturday", "short": "Sat", "hours": "By appointment" },
+        { "label": "Sunday", "short": "Sun", "hours": "Closed" }
+      ]
+    }
+  },
+  "process": {
+    "eyebrow": "Workflow",
+    "heading": "A comprehensive way of working",
+    "description": "One team, one timeline, one point of accountability.",
+    "cardTitle": "End-to-end process",
+    "counterPrefix": "Step",
+    "nextLabel": "Next step",
+    "imageAlt": "Engineer reviewing an automation system on a production floor",
+    "imageCaption": "Partner automation line — Q3 2025",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Discovery & needs audit",
+        "meta": "Week 1–2",
+        "description": "We map the business challenge, audit current workflows, and agree on target KPIs."
+      },
+      {
+        "number": "02",
+        "title": "Strategy & architecture design",
+        "meta": "Week 3–4",
+        "description": "An operating blueprint, execution timeline, role split, and resource allocation."
+      },
+      {
+        "number": "03",
+        "title": "Measurable implementation",
+        "meta": "Week 5–10",
+        "description": "Phased delivery with weekly reporting, quality control, and room to correct before go-live."
+      },
+      {
+        "number": "04",
+        "title": "Optimisation & ongoing support",
+        "meta": "Week 11–12",
+        "description": "Post-launch performance review, team training, and adjustments as the business scales."
+      }
+    ]
+  },
+  "kpi": {
+    "eyebrow": "Measured impact",
+    "caption": "Verified across 150+ projects since 2006.",
+    "items": [
+      { "value": 99.8, "decimals": 1, "suffix": "%", "label": "Execution accuracy" },
+      { "value": 24, "decimals": 0, "suffix": "/7", "label": "Support & control" },
+      { "value": 150, "decimals": 0, "suffix": "+", "label": "Projects delivered" },
+      { "value": 100, "decimals": 0, "suffix": "+", "label": "Satisfied B2B clients" }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Next step",
+    "title": "Ready to map your first 90 days?",
+    "description": "Send a short brief. We reply with a hypothesis, a scope, and a time estimate — not a sales deck.",
+    "primary": "Schedule a consultation",
+    "secondary": "Chat on WhatsApp",
+    "note": "Free · 30 minutes · no commitment"
+  },
+  "footer": {
+    "blurb": "A B2B strategy and operations consultancy. Three operational hubs, one standard of execution.",
+    "columns": {
+      "company": "Company",
+      "services": "Services",
+      "contact": "Head office"
+    },
+    "addressLabel": "Address",
+    "address": ["Menara Sentraya, 18th Floor", "Jl. Jend. Sudirman Kav. 52–53", "South Jakarta 12190"],
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "hoursLabel": "Office hours",
+    "hours": "Monday–Friday · 08.00–18.00 WIB",
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms & Conditions"
+    },
+    "social": {
+      "linkedin": "NusaVektor on LinkedIn",
+      "instagram": "NusaVektor on Instagram"
+    },
+    "copyright": "© 2026 PT NusaVektor Konsultama. All rights reserved.",
+    "coordinate": "6.2249° S · 106.8090° E",
+    "backTop": "Back to top"
+  },
+  "about": {
+    "meta": {
+      "title": "About Us",
+      "description": "Since 2006, NusaVektor has helped B2B teams tidy up operations, measure performance, and deliver on time. Meet our team, values, and certifications."
+    },
+    "hero": {
+      "eyebrow": "About NusaVektor",
+      "title": [
+        { "text": "We build operations that can be " },
+        { "text": "held accountable", "accent": true },
+        { "text": "." }
+      ],
+      "description": "NusaVektor is a B2B strategy and operations consultancy. We work on the execution side: tidying processes, installing systems, and making sure the numbers hold up.",
+      "imageAlt": "Warehouse with tall racks and organised boxes",
+      "badgeTitle": "Head office",
+      "badgeSub": "South Jakarta",
+      "facts": [
+        { "value": "2006", "label": "Founded" },
+        { "value": "42", "label": "Consultants & staff" },
+        { "value": "3", "label": "Operational hubs" }
+      ]
+    },
+    "story": {
+      "eyebrow": "Profile",
+      "heading": "Built on the operations floor, not in a presentation room.",
+      "paragraphs": [
+        "We started as a process audit team for distributors and manufacturers in Java. The work was simple: walk the production floor, count the steps, and find where time and cost leak out.",
+        "Twenty years later, the discipline hasn't changed. Every engagement still starts with field observation, is measured against data, and ends with a document your own team can run."
+      ],
+      "quote": "If a recommendation can't be executed by the client team without us, it isn't finished.",
+      "quoteBy": "Arga Prawira — Managing Partner"
+    },
+    "values": {
+      "eyebrow": "Core values",
+      "heading": "Three things we don't negotiate.",
+      "items": [
+        {
+          "title": "Measured",
+          "desc": "Every recommendation has a baseline, a target, and a way to verify it. Without those, we don't start."
+        },
+        {
+          "title": "Transparent",
+          "desc": "Scope, cost, and risk are written down upfront. No surprise costs mid-project."
+        },
+        {
+          "title": "Accountable",
+          "desc": "One partner leads each engagement from discovery through handover."
+        }
+      ]
+    },
+    "visionMission": {
+      "visionLabel": "Vision",
+      "vision": "To be the most reliable operations partner for Indonesian B2B businesses in the regional market.",
+      "missionLabel": "Mission",
+      "mission": [
+        "Bring international execution standards within reach of mid-sized companies.",
+        "Build client capability instead of consultant dependency.",
+        "Keep cost, timeline, and outcomes transparent at every stage."
+      ]
+    },
+    "certifications": {
+      "eyebrow": "Standards & certifications",
+      "heading": "Our audits follow recognised frameworks.",
+      "description": "These certifications cover our internal process and the audit methodology we apply to clients.",
+      "items": [
+        {
+          "name": "ISO 9001:2015",
+          "issuer": "Quality management",
+          "year": "Since 2014",
+          "desc": "Quality control across the entire engagement cycle, from proposal to handover."
+        },
+        {
+          "name": "SOC 2 Type II",
+          "issuer": "Information security",
+          "year": "Since 2021",
+          "desc": "Annually audited controls for client data security, availability, and confidentiality."
+        },
+        {
+          "name": "Lean Six Sigma",
+          "issuer": "In-house Black Belt",
+          "year": "Since 2009",
+          "desc": "The waste-elimination method behind our process and cost audits."
+        },
+        {
+          "name": "ITIL 4",
+          "issuer": "IT service management",
+          "year": "Since 2018",
+          "desc": "The service governance framework for SLA design and support operations."
+        }
+      ]
+    },
+    "timeline": {
+      "eyebrow": "Journey",
+      "heading": "Twenty years, three hubs.",
+      "items": [
+        {
+          "year": "2006",
+          "title": "Founded in Jakarta",
+          "desc": "Started as a process audit team for building-materials distributors."
+        },
+        {
+          "year": "2012",
+          "title": "Surabaya expansion",
+          "desc": "A second operational hub for manufacturing clients in East Java."
+        },
+        {
+          "year": "2018",
+          "title": "Digital transformation practice",
+          "desc": "An ERP, integration, and workflow automation team was formed."
+        },
+        {
+          "year": "2022",
+          "title": "100th B2B client",
+          "desc": "Executive analytics and SLA governance services launched."
+        },
+        {
+          "year": "2026",
+          "title": "Medan hub & the 90-day practice",
+          "desc": "The 90-day implementation program became our standard engagement."
+        }
+      ]
+    },
+    "team": {
+      "eyebrow": "Core team",
+      "heading": "Partners who lead directly.",
+      "description": "No handover to a junior team. The partner you meet at discovery is the partner who signs the handover.",
+      "linkedinLabel": "LinkedIn profile",
+      "members": [
+        {
+          "name": "Arga Prawira",
+          "role": "Managing Partner",
+          "bio": "20 years of operations audits for distributors and manufacturers."
+        },
+        {
+          "name": "Nadia Kusuma",
+          "role": "Head of Operations",
+          "bio": "Leads implementation programs and quality control across hubs."
+        },
+        {
+          "name": "Raka Mahendra",
+          "role": "Director, Digital Transformation",
+          "bio": "Architect of ERP integrations and B2B workflow automation."
+        },
+        {
+          "name": "Sinta Hardjono",
+          "role": "Head of Client Success",
+          "bio": "Keeps reporting cadence, SLAs, and long-term client satisfaction on track."
+        }
+      ]
+    }
+  },
+  "servicesPage": {
+    "meta": {
+      "title": "Services",
+      "description": "Business audits, digital transformation, executive analytics, and SLA governance. Four NusaVektor disciplines with clear SLAs and deliverables."
+    },
+    "hero": {
+      "eyebrow": "Services",
+      "title": [
+        { "text": "Four disciplines, one " },
+        { "text": "standard of execution", "accent": true },
+        { "text": "." }
+      ],
+      "description": "Start with the single most expensive problem, or combine everything into a 90-day program on one timeline.",
+      "note": "Every engagement begins with a 30-minute discovery at no cost."
+    },
+    "scope": {
+      "eyebrow": "Scope of work",
+      "heading": "Detail, SLA, and verifiable outcomes.",
+      "description": "Every service has written deliverables. No grey scope.",
+      "deliverablesLabel": "What you receive",
+      "slaLabel": "Estimated SLA",
+      "cta": "Request this scope"
+    },
+    "addons": {
+      "eyebrow": "Additional services",
+      "heading": "Three fast ways to start.",
+      "description": "Short scope, specific output, no annual contract."
+    },
+    "faq": {
+      "eyebrow": "Common questions",
+      "heading": "What procurement teams usually ask.",
+      "items": [
+        {
+          "q": "How is project pricing structured?",
+          "a": "We use a fixed fee per phase with a written scope. For 90-day programs, fees are split into three milestone-based instalments, not calendar dates."
+        },
+        {
+          "q": "Does our team need to dedicate people?",
+          "a": "Yes, at least one process owner per workstream. We work alongside your internal team rather than replacing it, so the capability stays after the project ends."
+        },
+        {
+          "q": "Can we start without a full audit?",
+          "a": "Yes. Additional services like system audits or team training are designed as short 2–14 business day engagements."
+        },
+        {
+          "q": "How is data confidentiality ensured?",
+          "a": "We sign an NDA before discovery, restrict data access per workstream, and operate SOC 2 Type II controls. All documents are returned or deleted at handover."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact",
+      "description": "Schedule a B2B consultation with NusaVektor. Send a brief, call our Jakarta office, or chat with our team on WhatsApp."
+    },
+    "hero": {
+      "eyebrow": "Contact",
+      "title": [
+        { "text": "Let's talk about " },
+        { "text": "your operations", "accent": true },
+        { "text": "." }
+      ],
+      "description": "Tell us the target or the bottleneck you're facing. We'll reply with the right questions, not a brochure.",
+      "note": "For RFPs and procurement documents, email procurement@nusavektor.co.id."
+    },
+    "form": {
+      "title": "B2B consultation form",
+      "desc": "Fields marked * are required. Your data is only used to follow up on this request.",
+      "name": "Full name",
+      "company": "Company name",
+      "email": "Business email",
+      "phone": "WhatsApp number",
+      "service": "Service of interest",
+      "message": "Project summary",
+      "consent": "I agree that this data is processed under the",
+      "consentLink": "Privacy Policy",
+      "submit": "Submit request",
+      "submitting": "Sending request",
+      "successTitle": "Your request is on record.",
+      "successDesc": "The B2B team will contact you within one business day. If it's urgent, use WhatsApp on the side.",
+      "reset": "Send another request",
+      "responseNote": "Reply within 1 business day",
+      "privacyNote": "We never share your data with third parties.",
+      "optional": "optional",
+      "servicePlaceholder": "Select a service",
+      "other": "Other / not sure yet",
+      "placeholders": {
+        "name": "Name and job title",
+        "company": "Ltd / PT / business name",
+        "email": "name@company.co.id",
+        "phone": "+62 812 3456 7890",
+        "message": "Project target, operational bottleneck, or the deadline you're facing…"
+      },
+      "errors": {
+        "name": "Name must be at least 2 characters.",
+        "company": "Company name must be at least 2 characters.",
+        "email": "Enter a valid business email.",
+        "phone": "Use an Indonesian number, e.g. 0812 3456 7890.",
+        "service": "Please choose a service.",
+        "message": "Tell us at least 20 characters about your needs.",
+        "consent": "Privacy consent is required.",
+        "generic": "The request could not be sent. Try again or contact us on WhatsApp.",
+        "captcha": "Security verification failed. Reload the page and try again."
+      }
+    },
+    "sidebar": {
+      "eyebrow": "Direct contact",
+      "title": "Prefer another channel?",
+      "desc": "Our B2B team is online during Jakarta business hours.",
+      "whatsapp": "WhatsApp Business",
+      "whatsappDesc": "Fastest response for quick questions.",
+      "email": "Email",
+      "emailDesc": "For RFPs, NDAs, and document attachments.",
+      "phone": "Office line",
+      "phoneDesc": "Monday–Friday, 08.00–18.00 WIB.",
+      "responseTitle": "What happens after you send?",
+      "responseDesc": "We read the brief, prepare 3–5 clarifying questions, then offer a 30-minute discovery slot.",
+      "hoursTitle": "Operating hours"
+    },
+    "offices": {
+      "title": "Three operational hubs",
+      "desc": "Head office in Jakarta, with field teams in Surabaya and Medan.",
+      "items": [
+        {
+          "city": "Jakarta",
+          "label": "Head office",
+          "address": "Menara Sentraya, 18th Floor, Jl. Jend. Sudirman Kav. 52–53, South Jakarta 12190",
+          "phone": "+62 21 5060 2006"
+        },
+        {
+          "city": "Surabaya",
+          "label": "Operational hub",
+          "address": "Pakuwon Center, 12th Floor, Jl. Embong Malang 1–5, Surabaya 60261",
+          "phone": "+62 31 9920 2012"
+        },
+        {
+          "city": "Medan",
+          "label": "Operational hub",
+          "address": "Medan Business Center, 9th Floor, Jl. Gatot Subroto 288, Medan 20112",
+          "phone": "+62 61 8050 2018"
+        }
+      ]
+    },
+    "map": {
+      "title": "Jakarta head office",
+      "desc": "Menara Sentraya, SCBD — five minutes from MRT Istora Mandiri.",
+      "cta": "Open in Google Maps",
+      "addressLabel": "Address"
+    }
+  },
+  "legal": {
+    "updatedLabel": "Last updated",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "1 January 2026",
+      "intro": "This policy explains how PT NusaVektor Konsultama collects, uses, and protects the data you submit through this site.",
+      "sections": [
+        {
+          "heading": "1. Data we collect",
+          "paragraphs": [
+            "We collect the data you enter in the contact form: name, company name, business email, WhatsApp number, service of interest, and project summary.",
+            "We also record aggregate technical data such as pages visited and device type for analytics."
+          ]
+        },
+        {
+          "heading": "2. Basis and purpose of processing",
+          "paragraphs": [
+            "Data is processed on the basis of our legitimate interest in following up consultation requests and preparing proposals.",
+            "We do not sell your data to third parties or use it for campaigns you did not request."
+          ]
+        },
+        {
+          "heading": "3. Storage and security",
+          "paragraphs": [
+            "Data is stored on cloud infrastructure with encryption in transit and role-based access. Access is limited to the B2B team and the partner handling your request.",
+            "We retain prospect data for a maximum of 24 months from the last contact, unless an active contractual relationship exists."
+          ]
+        },
+        {
+          "heading": "4. Third parties",
+          "paragraphs": [
+            "We use transactional email, analytics, and form-protection providers (Cloudflare Turnstile) that process data on our instructions.",
+            "Every data processor is bound by confidentiality and compliance obligations."
+          ]
+        },
+        {
+          "heading": "5. Your rights",
+          "paragraphs": [
+            "You may request access, correction, or deletion of your data by emailing privacy@nusavektor.co.id. We respond within 14 business days.",
+            "If you are in a jurisdiction with applicable data protection law, we respect any additional rights you hold."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "updated": "1 January 2026",
+      "intro": "These terms govern use of the NusaVektor site and the nature of the information it contains.",
+      "sections": [
+        {
+          "heading": "1. Site information",
+          "paragraphs": [
+            "All content is provided for general information. Figures, case studies, and SLA estimates are indicative and do not replace a signed engagement agreement.",
+            "We aim for accuracy but do not guarantee the site is error-free or uninterrupted."
+          ]
+        },
+        {
+          "heading": "2. Intellectual property",
+          "paragraphs": [
+            "The name, logo, design, and materials on this site are owned by PT NusaVektor Konsultama or its licensors.",
+            "You may not copy or use the materials for commercial purposes without written permission."
+          ]
+        },
+        {
+          "heading": "3. Permitted use",
+          "paragraphs": [
+            "You agree to use this site reasonably, not to interfere with its security or performance, and not to submit unlawful content.",
+            "The contact form may not be used for spam, fraud, or malware distribution."
+          ]
+        },
+        {
+          "heading": "4. Limitation of liability",
+          "paragraphs": [
+            "Business decisions you make based on information on this site remain your responsibility.",
+            "To the extent permitted by law, we are not liable for indirect losses arising from use of the site."
+          ]
+        },
+        {
+          "heading": "5. Governing law",
+          "paragraphs": [
+            "These terms are governed by the laws of the Republic of Indonesia. Disputes are resolved through deliberation and, if necessary, the competent court in South Jakarta.",
+            "Questions about these terms can be sent to legal@nusavektor.co.id."
+          ]
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "This page isn't on our map.",
+    "description": "The link may have moved. Start again from the homepage, or talk to the B2B team directly.",
+    "cta": "Back to home",
+    "secondary": "Contact the team"
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "tooltip": "Chat with the B2B team",
+    "message": "Hi NusaVektor, I'd like to discuss our B2B operations needs.",
+    "servicePrefix": "Hi NusaVektor, I'd like to discuss the service",
+    "closing": "Thank you."
+  }
+}
