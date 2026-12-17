@@ -52,7 +52,8 @@ export function createContactFormSchema(errors: ContactFieldErrors) {
 export function createContactApiSchema(errors: ContactFieldErrors) {
   return createContactFormSchema(errors).extend({
     captchaToken: z.string().max(4096).optional().default(""),
-    website: z.string().max(0).optional().default(""),
+    // Honeypot accepts any string so the route can silently discard bot submissions.
+    website: z.string().max(500).optional().default(""),
     locale: z.enum(["id", "en"]).optional().default("id"),
   });
 }

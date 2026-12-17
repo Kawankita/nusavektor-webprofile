@@ -171,6 +171,11 @@ export async function POST(request: Request) {
 
   const data = parsed.data;
 
+  if (data.website) {
+    // Honeypot filled: pretend success so bots get no signal, but send nothing.
+    return NextResponse.json({ ok: true });
+  }
+
   const captchaOk = await verifyCaptcha(data.captchaToken, ip);
   if (!captchaOk) {
     const captchaMessage =
